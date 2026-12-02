@@ -2,165 +2,164 @@
 
 - Log: `/var/log/ufw.log`
 - Window: last 24.0 hours
-- Total blocks: 4349
-- Unique source IPs: 2909
-- Unique countries/cities (24h): 519
-- Unique destination ports: 2053
+- Total blocks: 4382
+- Unique source IPs: 2795
+- Unique countries/cities (24h): 494
+- Unique destination ports: 1926
 
 ## Top destination ports
 | # | Destination port | Count | % |
 | ---: | --- | ---: | ---: |
-| 1 | `23` | 1146 | 26.4% |
-| 2 | `22` | 64 | 1.5% |
-| 3 | `5060` | 30 | 0.7% |
-| 4 | `53` | 24 | 0.6% |
-| 5 | `3389` | 23 | 0.5% |
-| 6 | `8080` | 20 | 0.5% |
-| 7 | `161` | 17 | 0.4% |
-| 8 | `8443` | 16 | 0.4% |
-| 9 | `8888` | 15 | 0.3% |
-| 10 | `8000` | 14 | 0.3% |
-| 11 | `9000` | 13 | 0.3% |
-| 12 | `3000` | 13 | 0.3% |
-| 13 | `1433` | 13 | 0.3% |
-| 14 | `3306` | 12 | 0.3% |
-| 15 | `9200` | 12 | 0.3% |
+| 1 | `23` | 1096 | 25.0% |
+| 2 | `22` | 63 | 1.4% |
+| 3 | `3389` | 35 | 0.8% |
+| 4 | `53` | 28 | 0.6% |
+| 5 | `8080` | 26 | 0.6% |
+| 6 | `1433` | 25 | 0.6% |
+| 7 | `5060` | 24 | 0.5% |
+| 8 | `2222` | 23 | 0.5% |
+| 9 | `3306` | 21 | 0.5% |
+| 10 | `465` | 16 | 0.4% |
+| 11 | `8888` | 15 | 0.3% |
+| 12 | `161` | 15 | 0.3% |
+| 13 | `8088` | 15 | 0.3% |
+| 14 | `21` | 14 | 0.3% |
+| 15 | `27017` | 14 | 0.3% |
 
 ## Top protocols
 | # | Protocol | Count | % |
 | ---: | --- | ---: | ---: |
-| 1 | `TCP` | 4044 | 93.0% |
-| 2 | `UDP` | 302 | 6.9% |
-| 3 | `47` | 2 | 0.0% |
-| 4 | `132` | 1 | 0.0% |
+| 1 | `TCP` | 4033 | 92.0% |
+| 2 | `UDP` | 339 | 7.7% |
+| 3 | `47` | 4 | 0.1% |
+| 4 | `132` | 4 | 0.1% |
+| 5 | `41` | 1 | 0.0% |
 
 ## Top source IPs
 | # | Source IP | Count | % |
 | ---: | --- | ---: | ---: |
-| 1 | `62.60.144.110` | 52 | 1.2% |
-| 2 | `3.131.24.55` | 14 | 0.3% |
-| 3 | `3.147.122.184` | 12 | 0.3% |
-| 4 | `34.228.104.231` | 12 | 0.3% |
-| 5 | `151.101.218.13` | 12 | 0.3% |
-| 6 | `91.196.152.222` | 11 | 0.3% |
-| 7 | `91.196.152.35` | 11 | 0.3% |
-| 8 | `100.28.153.226` | 11 | 0.3% |
-| 9 | `91.230.168.190` | 11 | 0.3% |
-| 10 | `18.119.209.50` | 11 | 0.3% |
-| 11 | `85.217.149.27` | 11 | 0.3% |
-| 12 | `47.94.197.173` | 11 | 0.3% |
-| 13 | `3.15.230.87` | 10 | 0.2% |
-| 14 | `195.184.76.220` | 10 | 0.2% |
-| 15 | `100.49.117.77` | 10 | 0.2% |
+| 1 | `216.180.246.168` | 116 | 2.6% |
+| 2 | `43.108.97.147` | 15 | 0.3% |
+| 3 | `34.228.104.231` | 12 | 0.3% |
+| 4 | `100.49.117.77` | 12 | 0.3% |
+| 5 | `85.217.149.27` | 12 | 0.3% |
+| 6 | `23.64.58.36` | 11 | 0.3% |
+| 7 | `91.196.152.123` | 10 | 0.2% |
+| 8 | `100.50.17.159` | 10 | 0.2% |
+| 9 | `91.196.152.222` | 10 | 0.2% |
+| 10 | `94.156.152.46` | 10 | 0.2% |
+| 11 | `91.196.152.35` | 9 | 0.2% |
+| 12 | `3.147.122.184` | 9 | 0.2% |
+| 13 | `91.231.89.72` | 9 | 0.2% |
+| 14 | `5.255.127.230` | 9 | 0.2% |
+| 15 | `91.231.89.224` | 9 | 0.2% |
 
 ## Top TCP flag patterns
 | # | Flags | Count | % |
 | ---: | --- | ---: | ---: |
-| 1 | `SYN` | 4001 | 98.9% |
-| 2 | `ACK+FIN+PSH` | 26 | 0.6% |
-| 3 | `ACK+PSH` | 7 | 0.2% |
-| 4 | `SYN+ECE+CWR` | 4 | 0.1% |
-| 5 | `ACK` | 4 | 0.1% |
-| 6 | `ACK+FIN` | 2 | 0.0% |
+| 1 | `SYN` | 3951 | 98.0% |
+| 2 | `ACK+FIN+PSH` | 50 | 1.2% |
+| 3 | `ACK+PSH` | 15 | 0.4% |
+| 4 | `ACK+FIN` | 11 | 0.3% |
+| 5 | `SYN+ECE+CWR` | 3 | 0.1% |
+| 6 | `ACK` | 3 | 0.1% |
 
 ## Top inbound interfaces (IN)
 | # | Interface | Count | % |
 | ---: | --- | ---: | ---: |
-| 1 | `eth0` | 4349 | 100.0% |
+| 1 | `eth0` | 4382 | 100.0% |
 
 ## Top source IP -> destination port
 | # | Source IP -> port | Count | % |
 | ---: | --- | ---: | ---: |
-| 1 | `47.94.197.173` -> `23` | 11 | 0.3% |
-| 2 | `193.46.255.86` -> `22` | 6 | 0.1% |
-| 3 | `151.101.218.13` -> `53003` | 6 | 0.1% |
-| 4 | `184.15.160.195` -> `16878` | 5 | 0.1% |
-| 5 | `31.3.216.211` -> `3389` | 4 | 0.1% |
-| 6 | `196.244.192.202` -> `22` | 4 | 0.1% |
-| 7 | `62.210.114.99` -> `3389` | 4 | 0.1% |
-| 8 | `125.25.232.87` -> `23` | 4 | 0.1% |
-| 9 | `151.101.218.73` -> `51825` | 4 | 0.1% |
-| 10 | `83.224.180.87` -> `23` | 4 | 0.1% |
-| 11 | `2.180.188.203` -> `23` | 4 | 0.1% |
-| 12 | `35.210.203.197` -> `15124` | 4 | 0.1% |
-| 13 | `117.27.135.87` -> `8888` | 4 | 0.1% |
-| 14 | `181.209.125.68` -> `23` | 4 | 0.1% |
-| 15 | `170.245.201.22` -> `23` | 4 | 0.1% |
+| 1 | `180.115.168.246` -> `23` | 8 | 0.2% |
+| 2 | `216.180.246.168` -> `515` | 8 | 0.2% |
+| 3 | `104.238.118.239` -> `23` | 7 | 0.2% |
+| 4 | `216.180.246.168` -> `502` | 7 | 0.2% |
+| 5 | `216.180.246.168` -> `657` | 7 | 0.2% |
+| 6 | `216.180.246.168` -> `666` | 7 | 0.2% |
+| 7 | `216.180.246.168` -> `667` | 7 | 0.2% |
+| 8 | `138.121.204.40` -> `23` | 6 | 0.1% |
+| 9 | `202.112.237.201` -> `53` | 6 | 0.1% |
+| 10 | `41.232.211.143` -> `37777` | 6 | 0.1% |
+| 11 | `216.180.246.168` -> `523` | 6 | 0.1% |
+| 12 | `216.180.246.168` -> `554` | 6 | 0.1% |
+| 13 | `216.180.246.168` -> `555` | 6 | 0.1% |
+| 14 | `178.20.210.152` -> `1723` | 5 | 0.1% |
+| 15 | `62.210.114.99` -> `3389` | 5 | 0.1% |
 
 ## Blocks per hour (UTC)
 | Hour (UTC) | Count | % |
 | :--- | ---: | ---: |
-| 2026-11-30 04:00:00:00 | 135 | 3.1% |
-| 2026-11-30 05:00:00:00 | 180 | 4.1% |
-| 2026-11-30 06:00:00:00 | 180 | 4.1% |
-| 2026-11-30 07:00:00:00 | 179 | 4.1% |
-| 2026-11-30 08:00:00:00 | 181 | 4.2% |
-| 2026-11-30 09:00:00:00 | 177 | 4.1% |
-| 2026-11-30 10:00:00:00 | 182 | 4.2% |
-| 2026-11-30 11:00:00:00 | 181 | 4.2% |
-| 2026-11-30 12:00:00:00 | 184 | 4.2% |
-| 2026-11-30 13:00:00:00 | 178 | 4.1% |
-| 2026-11-30 14:00:00:00 | 181 | 4.2% |
-| 2026-11-30 15:00:00:00 | 181 | 4.2% |
-| 2026-11-30 16:00:00:00 | 180 | 4.1% |
-| 2026-11-30 17:00:00:00 | 190 | 4.4% |
-| 2026-11-30 18:00:00:00 | 182 | 4.2% |
-| 2026-11-30 19:00:00:00 | 178 | 4.1% |
-| 2026-11-30 20:00:00:00 | 182 | 4.2% |
-| 2026-11-30 21:00:00:00 | 180 | 4.1% |
-| 2026-11-30 22:00:00:00 | 180 | 4.1% |
-| 2026-11-30 23:00:00:00 | 179 | 4.1% |
-| 2026-12-01 00:00:00:00 | 180 | 4.1% |
-| 2026-12-01 01:00:00:00 | 187 | 4.3% |
-| 2026-12-01 02:00:00:00 | 186 | 4.3% |
-| 2026-12-01 03:00:00:00 | 180 | 4.1% |
-| 2026-12-01 04:00:00:00 | 46 | 1.1% |
+| 2026-12-01 04:00:00:00 | 133 | 3.0% |
+| 2026-12-01 05:00:00:00 | 182 | 4.2% |
+| 2026-12-01 06:00:00:00 | 178 | 4.1% |
+| 2026-12-01 07:00:00:00 | 182 | 4.2% |
+| 2026-12-01 08:00:00:00 | 180 | 4.1% |
+| 2026-12-01 09:00:00:00 | 179 | 4.1% |
+| 2026-12-01 10:00:00:00 | 181 | 4.1% |
+| 2026-12-01 11:00:00:00 | 180 | 4.1% |
+| 2026-12-01 12:00:00:00 | 179 | 4.1% |
+| 2026-12-01 13:00:00:00 | 181 | 4.1% |
+| 2026-12-01 14:00:00:00 | 191 | 4.4% |
+| 2026-12-01 15:00:00:00 | 194 | 4.4% |
+| 2026-12-01 16:00:00:00 | 181 | 4.1% |
+| 2026-12-01 17:00:00:00 | 180 | 4.1% |
+| 2026-12-01 18:00:00:00 | 180 | 4.1% |
+| 2026-12-01 19:00:00:00 | 207 | 4.7% |
+| 2026-12-01 20:00:00:00 | 180 | 4.1% |
+| 2026-12-01 21:00:00:00 | 188 | 4.3% |
+| 2026-12-01 22:00:00:00 | 180 | 4.1% |
+| 2026-12-01 23:00:00:00 | 180 | 4.1% |
+| 2026-12-02 00:00:00:00 | 179 | 4.1% |
+| 2026-12-02 01:00:00:00 | 181 | 4.1% |
+| 2026-12-02 02:00:00:00 | 178 | 4.1% |
+| 2026-12-02 03:00:00:00 | 181 | 4.1% |
+| 2026-12-02 04:00:00:00 | 47 | 1.1% |
 
 ## Top source countries/cities
 | # | Location | Count | % |
 | ---: | --- | ---: | ---: |
-| 1 | Arak, Iran | 52 | 24.9% |
-| 2 | Dublin, United States | 37 | 17.7% |
-| 3 | Ashburn, United States | 33 | 15.8% |
-| 4 | Roubaix, France | 22 | 10.5% |
-| 5 | Buenos Aires, Argentina | 12 | 5.7% |
-| 6 | Hillsboro, United States | 11 | 5.3% |
-| 7 | Beauharnois, Canada | 11 | 5.3% |
-| 8 | Beijing, China | 11 | 5.3% |
-| 9 | Columbus, United States | 10 | 4.8% |
-| 10 | Warrenton, United States | 10 | 4.8% |
+| 1 | Massy, France | 116 | 44.1% |
+| 2 | Ashburn, United States | 34 | 12.9% |
+| 3 | Roubaix, France | 29 | 11.0% |
+| 4 | Gravelines, France | 18 | 6.8% |
+| 5 | Seoul, South Korea | 15 | 5.7% |
+| 6 | Beauharnois, Canada | 12 | 4.6% |
+| 7 | Buenos Aires, Argentina | 11 | 4.2% |
+| 8 | Centurion, South Africa | 10 | 3.8% |
+| 9 | Dublin, United States | 9 | 3.4% |
+| 10 | Dronten, The Netherlands | 9 | 3.4% |
 
 ## Geolocation (max 15 IPs)
 | # | Source IP | Count | % | Location | Network / hint |
 | ---: | --- | ---: | ---: | --- | --- |
-| 1 | `62.60.144.110` | 52 | 24.9% | Iran / Markazi / Arak / Abr Baran Information Technologists LLC | No apparent signal |
-| 2 | `3.131.24.55` | 14 | 6.7% | United States / Ohio / Dublin / AWS EC2 (us-east-2) | Hosting/Cloud (aws) |
-| 3 | `3.147.122.184` | 12 | 5.7% | United States / Ohio / Dublin / AWS EC2 (us-east-2) | Hosting/Cloud (aws) |
-| 4 | `34.228.104.231` | 12 | 5.7% | United States / Virginia / Ashburn / AWS EC2 (us-east-1) | Hosting/Cloud (aws) |
-| 5 | `151.101.218.13` | 12 | 5.7% | Argentina / Buenos Aires F.D. / Buenos Aires / Fastly, Inc. | CDN/Edge (fastly) |
-| 6 | `91.196.152.222` | 11 | 5.3% | France / Hauts-de-France / Roubaix / ONYPHE | No apparent signal |
-| 7 | `91.196.152.35` | 11 | 5.3% | France / Hauts-de-France / Roubaix / ONYPHE | No apparent signal |
-| 8 | `100.28.153.226` | 11 | 5.3% | United States / Virginia / Ashburn / AWS EC2 (us-east-1) | Hosting/Cloud (aws) |
-| 9 | `91.230.168.190` | 11 | 5.3% | United States / Oregon / Hillsboro / ONYPHE | No apparent signal |
-| 10 | `18.119.209.50` | 11 | 5.3% | United States / Ohio / Dublin / AWS EC2 (us-east-2) | Hosting/Cloud (aws) |
-| 11 | `85.217.149.27` | 11 | 5.3% | Canada / Quebec / Beauharnois / Modat B.V | No apparent signal |
-| 12 | `47.94.197.173` | 11 | 5.3% | China / Beijing / Beijing / Aliyun Computing Co., LTD | Hosting/Cloud (alibaba) |
-| 13 | `3.15.230.87` | 10 | 4.8% | United States / Ohio / Columbus / AWS EC2 (us-east-2) | Hosting/Cloud (aws) |
-| 14 | `195.184.76.220` | 10 | 4.8% | United States / Virginia / Warrenton / ONYPHE | No apparent signal |
-| 15 | `100.49.117.77` | 10 | 4.8% | United States / Virginia / Ashburn / AWS EC2 (us-east-1) | Hosting/Cloud (aws) |
+| 1 | `216.180.246.168` | 116 | 44.1% | France / Île-de-France / Massy / Internet Utilities NA LLC | Hosting/Cloud (google llc) |
+| 2 | `43.108.97.147` | 15 | 5.7% | South Korea / Seoul / Seoul / Alibaba.com LLC | Hosting/Cloud (alibaba) |
+| 3 | `34.228.104.231` | 12 | 4.6% | United States / Virginia / Ashburn / AWS EC2 (us-east-1) | Hosting/Cloud (aws) |
+| 4 | `100.49.117.77` | 12 | 4.6% | United States / Virginia / Ashburn / AWS EC2 (us-east-1) | Hosting/Cloud (aws) |
+| 5 | `85.217.149.27` | 12 | 4.6% | Canada / Quebec / Beauharnois / Modat B.V | No apparent signal |
+| 6 | `23.64.58.36` | 11 | 4.2% | Argentina / Buenos Aires F.D. / Buenos Aires / Akamai Technologies, Inc. | CDN/Edge (akamai) |
+| 7 | `91.196.152.123` | 10 | 3.8% | France / Hauts-de-France / Roubaix / ONYPHE | No apparent signal |
+| 8 | `100.50.17.159` | 10 | 3.8% | United States / Virginia / Ashburn / AWS EC2 (us-east-1) | Hosting/Cloud (aws) |
+| 9 | `91.196.152.222` | 10 | 3.8% | France / Hauts-de-France / Roubaix / ONYPHE | No apparent signal |
+| 10 | `94.156.152.46` | 10 | 3.8% | South Africa / Gauteng / Centurion / Internet Magnate (Pty) Ltd | No apparent signal |
+| 11 | `91.196.152.35` | 9 | 3.4% | France / Hauts-de-France / Roubaix / ONYPHE | No apparent signal |
+| 12 | `3.147.122.184` | 9 | 3.4% | United States / Ohio / Dublin / AWS EC2 (us-east-2) | Hosting/Cloud (aws) |
+| 13 | `91.231.89.72` | 9 | 3.4% | France / Hauts-de-France / Gravelines / ONYPHE | No apparent signal |
+| 14 | `5.255.127.230` | 9 | 3.4% | The Netherlands / Flevoland / Dronten / TIG | No apparent signal |
+| 15 | `91.231.89.224` | 9 | 3.4% | France / Hauts-de-France / Gravelines / ONYPHE | No apparent signal |
 
 ## VPN/Proxy/Hosting suspicion (heuristic)
 | # | Source IP | Count | % | Suspicion | Location |
 | ---: | --- | ---: | ---: | --- | --- |
-| 1 | `3.131.24.55` | 14 | 13.6% | Hosting/Cloud (aws) | United States / Ohio / Dublin / AWS EC2 (us-east-2) |
-| 2 | `3.147.122.184` | 12 | 11.7% | Hosting/Cloud (aws) | United States / Ohio / Dublin / AWS EC2 (us-east-2) |
-| 3 | `34.228.104.231` | 12 | 11.7% | Hosting/Cloud (aws) | United States / Virginia / Ashburn / AWS EC2 (us-east-1) |
-| 4 | `151.101.218.13` | 12 | 11.7% | CDN/Edge (fastly) | Argentina / Buenos Aires F.D. / Buenos Aires / Fastly, Inc. |
-| 5 | `100.28.153.226` | 11 | 10.7% | Hosting/Cloud (aws) | United States / Virginia / Ashburn / AWS EC2 (us-east-1) |
-| 6 | `18.119.209.50` | 11 | 10.7% | Hosting/Cloud (aws) | United States / Ohio / Dublin / AWS EC2 (us-east-2) |
-| 7 | `47.94.197.173` | 11 | 10.7% | Hosting/Cloud (alibaba) | China / Beijing / Beijing / Aliyun Computing Co., LTD |
-| 8 | `3.15.230.87` | 10 | 9.7% | Hosting/Cloud (aws) | United States / Ohio / Columbus / AWS EC2 (us-east-2) |
-| 9 | `100.49.117.77` | 10 | 9.7% | Hosting/Cloud (aws) | United States / Virginia / Ashburn / AWS EC2 (us-east-1) |
+| 1 | `216.180.246.168` | 116 | 62.7% | Hosting/Cloud (google llc) | France / Île-de-France / Massy / Internet Utilities NA LLC |
+| 2 | `43.108.97.147` | 15 | 8.1% | Hosting/Cloud (alibaba) | South Korea / Seoul / Seoul / Alibaba.com LLC |
+| 3 | `34.228.104.231` | 12 | 6.5% | Hosting/Cloud (aws) | United States / Virginia / Ashburn / AWS EC2 (us-east-1) |
+| 4 | `100.49.117.77` | 12 | 6.5% | Hosting/Cloud (aws) | United States / Virginia / Ashburn / AWS EC2 (us-east-1) |
+| 5 | `23.64.58.36` | 11 | 5.9% | CDN/Edge (akamai) | Argentina / Buenos Aires F.D. / Buenos Aires / Akamai Technologies, Inc. |
+| 6 | `100.50.17.159` | 10 | 5.4% | Hosting/Cloud (aws) | United States / Virginia / Ashburn / AWS EC2 (us-east-1) |
+| 7 | `3.147.122.184` | 9 | 4.9% | Hosting/Cloud (aws) | United States / Ohio / Dublin / AWS EC2 (us-east-2) |
 
 ## Charts
 ![Top destination ports](ufw_plots/ufw_top_ports.jpg)
