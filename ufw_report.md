@@ -2,138 +2,168 @@
 
 - Log: `/var/log/ufw.log`
 - Window: last 24.0 hours
-- Total blocks: 590
-- Unique source IPs: 499
-- Unique countries/cities (24h): 95
-- Unique destination ports: 453
+- Total blocks: 4404
+- Unique source IPs: 2530
+- Unique countries/cities (24h): 281
+- Unique destination ports: 2296
 
 ## Top destination ports
 | # | Destination port | Count | % |
 | ---: | --- | ---: | ---: |
-| 1 | `22` | 14 | 2.4% |
-| 2 | `23` | 10 | 1.7% |
-| 3 | `3389` | 9 | 1.5% |
-| 4 | `8081` | 7 | 1.2% |
-| 5 | `8888` | 6 | 1.0% |
-| 6 | `8443` | 5 | 0.8% |
-| 7 | `1433` | 5 | 0.8% |
-| 8 | `5060` | 5 | 0.8% |
-| 9 | `8080` | 4 | 0.7% |
-| 10 | `3000` | 4 | 0.7% |
-| 11 | `5555` | 4 | 0.7% |
-| 12 | `21` | 4 | 0.7% |
-| 13 | `59278` | 4 | 0.7% |
-| 14 | `unknown` | 3 | 0.5% |
-| 15 | `500` | 3 | 0.5% |
+| 1 | `23` | 102 | 2.3% |
+| 2 | `1433` | 59 | 1.3% |
+| 3 | `22` | 58 | 1.3% |
+| 4 | `53` | 43 | 1.0% |
+| 5 | `8080` | 36 | 0.8% |
+| 6 | `3389` | 36 | 0.8% |
+| 7 | `5060` | 29 | 0.7% |
+| 8 | `3306` | 26 | 0.6% |
+| 9 | `8081` | 25 | 0.6% |
+| 10 | `60000` | 24 | 0.5% |
+| 11 | `8888` | 20 | 0.5% |
+| 12 | `9200` | 19 | 0.4% |
+| 13 | `8443` | 18 | 0.4% |
+| 14 | `3000` | 18 | 0.4% |
+| 15 | `8000` | 16 | 0.4% |
 
 ## Top protocols
 | # | Protocol | Count | % |
 | ---: | --- | ---: | ---: |
-| 1 | `TCP` | 532 | 90.2% |
-| 2 | `UDP` | 55 | 9.3% |
-| 3 | `4` | 1 | 0.2% |
-| 4 | `132` | 1 | 0.2% |
-| 5 | `47` | 1 | 0.2% |
+| 1 | `TCP` | 4009 | 91.0% |
+| 2 | `UDP` | 387 | 8.8% |
+| 3 | `47` | 4 | 0.1% |
+| 4 | `132` | 3 | 0.1% |
+| 5 | `41` | 1 | 0.0% |
 
 ## Top source IPs
 | # | Source IP | Count | % |
 | ---: | --- | ---: | ---: |
-| 1 | `23.237.106.194` | 6 | 1.0% |
-| 2 | `77.239.124.161` | 6 | 1.0% |
-| 3 | `182.92.21.170` | 5 | 0.8% |
-| 4 | `23.237.106.198` | 4 | 0.7% |
-| 5 | `20.33.63.60` | 4 | 0.7% |
-| 6 | `150.107.36.236` | 3 | 0.5% |
-| 7 | `141.98.83.48` | 3 | 0.5% |
-| 8 | `31.14.32.6` | 3 | 0.5% |
-| 9 | `35.206.165.138` | 3 | 0.5% |
-| 10 | `66.132.224.43` | 3 | 0.5% |
-| 11 | `66.132.224.45` | 2 | 0.3% |
-| 12 | `193.163.125.164` | 2 | 0.3% |
-| 13 | `66.132.195.30` | 2 | 0.3% |
-| 14 | `103.174.238.5` | 2 | 0.3% |
-| 15 | `193.163.125.168` | 2 | 0.3% |
+| 1 | `216.180.246.150` | 173 | 3.9% |
+| 2 | `23.237.106.198` | 37 | 0.8% |
+| 3 | `74.82.62.137` | 32 | 0.7% |
+| 4 | `183.91.11.226` | 22 | 0.5% |
+| 5 | `23.237.106.194` | 20 | 0.5% |
+| 6 | `45.198.224.125` | 17 | 0.4% |
+| 7 | `151.101.218.13` | 16 | 0.4% |
+| 8 | `18.119.209.50` | 15 | 0.3% |
+| 9 | `66.132.224.31` | 15 | 0.3% |
+| 10 | `216.180.246.216` | 15 | 0.3% |
+| 11 | `66.132.224.37` | 14 | 0.3% |
+| 12 | `204.8.237.127` | 14 | 0.3% |
+| 13 | `151.101.218.73` | 14 | 0.3% |
+| 14 | `3.83.245.221` | 13 | 0.3% |
+| 15 | `66.132.224.45` | 12 | 0.3% |
 
 ## Top TCP flag patterns
 | # | Flags | Count | % |
 | ---: | --- | ---: | ---: |
-| 1 | `SYN` | 532 | 100.0% |
+| 1 | `SYN` | 3898 | 97.2% |
+| 2 | `ACK+FIN+PSH` | 60 | 1.5% |
+| 3 | `SYN+ECE+CWR` | 15 | 0.4% |
+| 4 | `ACK+PSH` | 13 | 0.3% |
+| 5 | `ACK+FIN` | 11 | 0.3% |
+| 6 | `ACK+RST` | 10 | 0.2% |
+| 7 | `ACK` | 1 | 0.0% |
+| 8 | `RST` | 1 | 0.0% |
 
 ## Top inbound interfaces (IN)
 | # | Interface | Count | % |
 | ---: | --- | ---: | ---: |
-| 1 | `eth0` | 590 | 100.0% |
+| 1 | `eth0` | 4404 | 100.0% |
 
 ## Top source IP -> destination port
 | # | Source IP -> port | Count | % |
 | ---: | --- | ---: | ---: |
-| 1 | `20.33.63.60` -> `59278` | 4 | 0.7% |
-| 2 | `103.174.238.5` -> `5038` | 2 | 0.3% |
-| 3 | `109.63.15.188` -> `22` | 2 | 0.3% |
-| 4 | `129.215.199.19` -> `8333` | 2 | 0.3% |
-| 5 | `98.81.252.69` -> `8443` | 2 | 0.3% |
-| 6 | `149.33.22.121` -> `3000` | 2 | 0.3% |
-| 7 | `35.210.80.36` -> `12520` | 2 | 0.3% |
-| 8 | `35.206.143.6` -> `5555` | 2 | 0.3% |
-| 9 | `119.73.7.202` -> `5555` | 2 | 0.3% |
-| 10 | `35.210.83.117` -> `55521` | 2 | 0.3% |
-| 11 | `35.206.155.153` -> `1433` | 2 | 0.3% |
-| 12 | `79.217.212.41` -> `23` | 2 | 0.3% |
-| 13 | `35.206.177.227` -> `15090` | 2 | 0.3% |
-| 14 | `66.132.224.45` -> `36719` | 1 | 0.2% |
-| 15 | `66.132.159.192` -> `14478` | 1 | 0.2% |
+| 1 | `183.91.11.226` -> `23` | 22 | 0.5% |
+| 2 | `216.180.246.216` -> `60000` | 10 | 0.2% |
+| 3 | `45.198.224.125` -> `8081` | 8 | 0.2% |
+| 4 | `216.180.246.150` -> `8789` | 8 | 0.2% |
+| 5 | `216.180.246.150` -> `8881` | 8 | 0.2% |
+| 6 | `216.180.246.150` -> `8898` | 8 | 0.2% |
+| 7 | `216.180.246.150` -> `8920` | 8 | 0.2% |
+| 8 | `216.180.246.150` -> `8993` | 8 | 0.2% |
+| 9 | `216.180.246.150` -> `8994` | 8 | 0.2% |
+| 10 | `216.180.246.150` -> `9056` | 8 | 0.2% |
+| 11 | `151.101.218.73` -> `52559` | 7 | 0.2% |
+| 12 | `216.180.246.150` -> `8784` | 7 | 0.2% |
+| 13 | `216.180.246.150` -> `8853` | 7 | 0.2% |
+| 14 | `216.180.246.150` -> `8933` | 7 | 0.2% |
+| 15 | `185.223.235.54` -> `29900` | 7 | 0.2% |
 
 ## Blocks per hour (UTC)
 | Hour (UTC) | Count | % |
 | :--- | ---: | ---: |
-| 2026-12-20 00:00:00:00 | 5 | 0.8% |
-| 2026-12-20 01:00:00:00 | 180 | 30.5% |
-| 2026-12-20 02:00:00:00 | 181 | 30.7% |
-| 2026-12-20 03:00:00:00 | 177 | 30.0% |
-| 2026-12-20 04:00:00:00 | 47 | 8.0% |
+| 2026-12-20 04:00:00:00 | 135 | 3.1% |
+| 2026-12-20 05:00:00:00 | 179 | 4.1% |
+| 2026-12-20 06:00:00:00 | 197 | 4.5% |
+| 2026-12-20 07:00:00:00 | 188 | 4.3% |
+| 2026-12-20 08:00:00:00 | 182 | 4.1% |
+| 2026-12-20 09:00:00:00 | 180 | 4.1% |
+| 2026-12-20 10:00:00:00 | 180 | 4.1% |
+| 2026-12-20 11:00:00:00 | 180 | 4.1% |
+| 2026-12-20 12:00:00:00 | 180 | 4.1% |
+| 2026-12-20 13:00:00:00 | 180 | 4.1% |
+| 2026-12-20 14:00:00:00 | 178 | 4.0% |
+| 2026-12-20 15:00:00:00 | 182 | 4.1% |
+| 2026-12-20 16:00:00:00 | 190 | 4.3% |
+| 2026-12-20 17:00:00:00 | 181 | 4.1% |
+| 2026-12-20 18:00:00:00 | 179 | 4.1% |
+| 2026-12-20 19:00:00:00 | 180 | 4.1% |
+| 2026-12-20 20:00:00:00 | 180 | 4.1% |
+| 2026-12-20 21:00:00:00 | 180 | 4.1% |
+| 2026-12-20 22:00:00:00 | 180 | 4.1% |
+| 2026-12-20 23:00:00:00 | 186 | 4.2% |
+| 2026-12-21 00:00:00:00 | 219 | 5.0% |
+| 2026-12-21 01:00:00:00 | 181 | 4.1% |
+| 2026-12-21 02:00:00:00 | 179 | 4.1% |
+| 2026-12-21 03:00:00:00 | 182 | 4.1% |
+| 2026-12-21 04:00:00:00 | 46 | 1.0% |
 
 ## Top source countries/cities
 | # | Location | Count | % |
 | ---: | --- | ---: | ---: |
-| 1 | Los Angeles, United States | 13 | 26.0% |
-| 2 | Ann Arbor, United States | 7 | 14.0% |
-| 3 | Paris, France | 6 | 12.0% |
-| 4 | Beijing, China | 5 | 10.0% |
-| 5 | São Paulo, Brazil | 4 | 8.0% |
-| 6 | Leeds, United Kingdom | 4 | 8.0% |
-| 7 | Panama City, Panama | 3 | 6.0% |
-| 8 | Amsterdam, The Netherlands | 3 | 6.0% |
-| 9 | Brussels, Belgium | 3 | 6.0% |
-| 10 | Tangerang, Indonesia | 2 | 4.0% |
+| 1 | Massy, France | 188 | 43.8% |
+| 2 | Los Angeles, United States | 57 | 13.3% |
+| 3 | Ann Arbor, United States | 41 | 9.6% |
+| 4 | Napa, United States | 32 | 7.5% |
+| 5 | Hanoi, Vietnam | 22 | 5.1% |
+| 6 | Stockholm, Sweden | 17 | 4.0% |
+| 7 | Buenos Aires, Argentina | 16 | 3.7% |
+| 8 | Dublin, United States | 15 | 3.5% |
+| 9 | Piscataway, United States | 14 | 3.3% |
+| 10 | Argentina / Buenos Aires F.D. / Buenos Aires / Fastly, Inc. | 14 | 3.3% |
+| 11 | Ashburn, United States | 13 | 3.0% |
 
 ## Geolocation (max 15 IPs)
 | # | Source IP | Count | % | Location | Network / hint |
 | ---: | --- | ---: | ---: | --- | --- |
-| 1 | `23.237.106.194` | 6 | 12.0% | United States / California / Los Angeles / FDCservers.net | Hosting/Cloud (servers) |
-| 2 | `77.239.124.161` | 6 | 12.0% | France / Île-de-France / Paris / RocketCloud | No apparent signal |
-| 3 | `182.92.21.170` | 5 | 10.0% | China / Beijing / Beijing / Aliyun Computing Co., LTD | Hosting/Cloud (alibaba) |
-| 4 | `23.237.106.198` | 4 | 8.0% | United States / California / Los Angeles / FDCservers.net | Hosting/Cloud (servers) |
-| 5 | `20.33.63.60` | 4 | 8.0% | Brazil / Sao Paulo / São Paulo / Microsoft Azure Cloud (brazilsouth) | Hosting/Cloud (azure) |
-| 6 | `150.107.36.236` | 3 | 6.0% | United States / California / Los Angeles / Ucloud Information Technology (hk) Limited | No apparent signal |
-| 7 | `141.98.83.48` | 3 | 6.0% | Panama / Provincia de Panamá / Panama City / GLOBALHOST | Hosting/Cloud (servers) |
-| 8 | `31.14.32.6` | 3 | 6.0% | The Netherlands / North Holland / Amsterdam / Modat | No apparent signal |
-| 9 | `35.206.165.138` | 3 | 6.0% | Belgium / Brussels Capital / Brussels / Google Cloud (europe-west1) | Hosting/Cloud (google cloud) |
-| 10 | `66.132.224.43` | 3 | 6.0% | United States / Michigan / Ann Arbor / Censys Inc | No apparent signal |
-| 11 | `66.132.224.45` | 2 | 4.0% | United States / Michigan / Ann Arbor / Censys Inc | No apparent signal |
-| 12 | `193.163.125.164` | 2 | 4.0% | United Kingdom / England / Leeds / Constantine Cybersecurity LTD | No apparent signal |
-| 13 | `66.132.195.30` | 2 | 4.0% | United States / Michigan / Ann Arbor / Censys, Inc. | No apparent signal |
-| 14 | `103.174.238.5` | 2 | 4.0% | Indonesia / Banten / Tangerang / PT Anugerah Cimanuk Raya | No apparent signal |
-| 15 | `193.163.125.168` | 2 | 4.0% | United Kingdom / England / Leeds / Constantine Cybersecurity LTD | No apparent signal |
+| 1 | `216.180.246.150` | 173 | 40.3% | France / Île-de-France / Massy / Google LLC | Hosting/Cloud (google llc) |
+| 2 | `23.237.106.198` | 37 | 8.6% | United States / California / Los Angeles / FDCservers.net | Hosting/Cloud (servers) |
+| 3 | `74.82.62.137` | 32 | 7.5% | United States / California / Napa / Online Brand Builder, LLC | No apparent signal |
+| 4 | `183.91.11.226` | 22 | 5.1% | Vietnam / Hanoi / Hanoi / CMCTELECOM | No apparent signal |
+| 5 | `23.237.106.194` | 20 | 4.7% | United States / California / Los Angeles / FDCservers.net | Hosting/Cloud (servers) |
+| 6 | `45.198.224.125` | 17 | 4.0% | Sweden / Stockholm County / Stockholm / Vpsvault.host LTD | No apparent signal |
+| 7 | `151.101.218.13` | 16 | 3.7% | Argentina / Buenos Aires F.D. / Buenos Aires / Fastly, Inc. | CDN/Edge (fastly) |
+| 8 | `18.119.209.50` | 15 | 3.5% | United States / Ohio / Dublin / AWS EC2 (us-east-2) | Hosting/Cloud (aws) |
+| 9 | `66.132.224.31` | 15 | 3.5% | United States / Michigan / Ann Arbor / Censys Inc | No apparent signal |
+| 10 | `216.180.246.216` | 15 | 3.5% | France / Île-de-France / Massy / Google LLC | Hosting/Cloud (google llc) |
+| 11 | `66.132.224.37` | 14 | 3.3% | United States / Michigan / Ann Arbor / Censys Inc | No apparent signal |
+| 12 | `204.8.237.127` | 14 | 3.3% | United States / New Jersey / Piscataway / HYAS | No apparent signal |
+| 13 | `151.101.218.73` | 14 | 3.3% | Argentina / Buenos Aires F.D. / Buenos Aires / Fastly, Inc. | CDN/Edge (fastly) |
+| 14 | `3.83.245.221` | 13 | 3.0% | United States / Virginia / Ashburn / AWS EC2 (us-east-1) | Hosting/Cloud (aws) |
+| 15 | `66.132.224.45` | 12 | 2.8% | United States / Michigan / Ann Arbor / Censys Inc | No apparent signal |
 
 ## VPN/Proxy/Hosting suspicion (heuristic)
 | # | Source IP | Count | % | Suspicion | Location |
 | ---: | --- | ---: | ---: | --- | --- |
-| 1 | `23.237.106.194` | 6 | 24.0% | Hosting/Cloud (servers) | United States / California / Los Angeles / FDCservers.net |
-| 2 | `182.92.21.170` | 5 | 20.0% | Hosting/Cloud (alibaba) | China / Beijing / Beijing / Aliyun Computing Co., LTD |
-| 3 | `23.237.106.198` | 4 | 16.0% | Hosting/Cloud (servers) | United States / California / Los Angeles / FDCservers.net |
-| 4 | `20.33.63.60` | 4 | 16.0% | Hosting/Cloud (azure) | Brazil / Sao Paulo / São Paulo / Microsoft Azure Cloud (brazilsouth) |
-| 5 | `141.98.83.48` | 3 | 12.0% | Hosting/Cloud (servers) | Panama / Provincia de Panamá / Panama City / GLOBALHOST |
-| 6 | `35.206.165.138` | 3 | 12.0% | Hosting/Cloud (google cloud) | Belgium / Brussels Capital / Brussels / Google Cloud (europe-west1) |
+| 1 | `216.180.246.150` | 173 | 57.1% | Hosting/Cloud (google llc) | France / Île-de-France / Massy / Google LLC |
+| 2 | `23.237.106.198` | 37 | 12.2% | Hosting/Cloud (servers) | United States / California / Los Angeles / FDCservers.net |
+| 3 | `23.237.106.194` | 20 | 6.6% | Hosting/Cloud (servers) | United States / California / Los Angeles / FDCservers.net |
+| 4 | `151.101.218.13` | 16 | 5.3% | CDN/Edge (fastly) | Argentina / Buenos Aires F.D. / Buenos Aires / Fastly, Inc. |
+| 5 | `18.119.209.50` | 15 | 5.0% | Hosting/Cloud (aws) | United States / Ohio / Dublin / AWS EC2 (us-east-2) |
+| 6 | `216.180.246.216` | 15 | 5.0% | Hosting/Cloud (google llc) | France / Île-de-France / Massy / Google LLC |
+| 7 | `151.101.218.73` | 14 | 4.6% | CDN/Edge (fastly) | Argentina / Buenos Aires F.D. / Buenos Aires / Fastly, Inc. |
+| 8 | `3.83.245.221` | 13 | 4.3% | Hosting/Cloud (aws) | United States / Virginia / Ashburn / AWS EC2 (us-east-1) |
 
 ## Charts
 ![Top destination ports](ufw_plots/ufw_top_ports.jpg)
